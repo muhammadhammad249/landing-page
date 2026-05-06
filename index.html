@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'><stop offset='0%25' stop-color='%236366f1'/><stop offset='100%25' stop-color='%23a855f7'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><path d='M16 46V18L26 36L32 24L38 36L48 18V46' stroke='white' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ModernUI - A beautiful, responsive landing page built with Tailwind CSS" />
+  <title>ModernUI - Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366f1',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    ::selection {
+      background: #6366f1;
+      color: white;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-in-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+
+    .animate-fade-in-up-delay-1 {
+      animation: fadeInUp 0.8s ease-out 0.15s forwards;
+      opacity: 0;
+    }
+
+    .animate-fade-in-up-delay-2 {
+      animation: fadeInUp 0.8s ease-out 0.3s forwards;
+      opacity: 0;
+    }
+
+    .animate-fade-in-up-delay-3 {
+      animation: fadeInUp 0.8s ease-out 0.45s forwards;
+      opacity: 0;
+    }
+
+    @keyframes glowPulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+      }
+
+      50% {
+        box-shadow: 0 0 40px rgba(99, 102, 241, 0.3);
+      }
+    }
+
+    .glow-pulse {
+      animation: glowPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes numberPop {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.2);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .number-pop {
+      animation: numberPop 0.2s ease-out;
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .shimmer-text {
+      background-size: 200% auto;
+      animation: shimmer 4s ease-in-out infinite;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="min-h-screen bg-slate-900 text-white scroll-smooth">
+
+
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <div class="flex-shrink-0">
+            <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-indigo-400">
+              Landing Page
+            </span>
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-8">
+              <a href="#home" class="text-gray-300 hover:text-white transition px-3 py-2 text-sm font-medium">Home</a>
+              <a href="#features"
+                class="text-gray-300 hover:text-white transition px-3 py-2 text-sm font-medium">Features</a>
+              <a href="#pricing"
+                class="text-gray-300 hover:text-white transition px-3 py-2 text-sm font-medium">Pricing</a>
+            </div>
+          </div>
+          <div>
+            <a href="#pricing"
+              class="bg-primary hover:bg-indigo-600 text-white px-6 py-2.5 rounded-full font-medium transition shadow-[0_4px_14px_0_rgba(99,102,241,0.39)] hover:shadow-[0_6px_20px_rgba(99,102,241,0.23)] hover:-translate-y-0.5 inline-block">
+              Get Started
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 sm:pt-40 sm:pb-24 lg:pb-32 overflow-hidden">
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div
+          class="inline-flex items-center rounded-full px-4 py-1.5 text-sm font-semibold text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 mb-8 mt-12 animate-fade-in-up">
+          ✨ Premium Tailwind Design
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 animate-fade-in-up-delay-1">
+          Build the future with <br class="hidden md:block" />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-primary shimmer-text">
+            Tailwind CSS
+          </span>
+        </h1>
+        <p class="mt-4 max-w-2xl text-lg md:text-xl text-gray-400 mx-auto mb-10 animate-fade-in-up-delay-2">
+          Create stunning, responsive, and animated user interfaces that leave a lasting impression.
+          Experience the next level of web design today.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mb-20 animate-fade-in-up-delay-3">
+          <a href="#pricing"
+            class="bg-primary hover:bg-indigo-600 text-white px-8 py-3.5 rounded-full text-lg font-medium transition shadow-lg hover:shadow-indigo-500/30 hover:-translate-y-0.5 inline-block text-center">
+            Start Building
+          </a>
+          <a href="#features"
+            class="bg-white/5 hover:bg-white/10 text-white border border-white/10 px-8 py-3.5 rounded-full text-lg font-medium transition backdrop-blur-sm hover:-translate-y-0.5 inline-block text-center">
+            View Components
+          </a>
+        </div>
+
+
+        <div
+          class="mx-auto max-w-md bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-xl shadow-2xl glow-pulse animate-fade-in-up-delay-3">
+          <p class="text-gray-300 mb-6 text-sm uppercase tracking-wider font-semibold">Interactive Counter App</p>
+          <div class="flex items-center justify-center gap-6">
+            <button id="btn-decrease"
+              class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-2xl active:scale-95 cursor-pointer">
+              −
+            </button>
+            <span id="counter-display"
+              class="text-5xl font-bold w-24 text-center bg-clip-text text-transparent bg-gradient-to-br from-white to-gray-400"
+              style="font-variant-numeric: tabular-nums;">
+              0
+            </span>
+            <button id="btn-increase"
+              class="w-14 h-14 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-2xl active:scale-95 cursor-pointer">
+              +
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-24 bg-slate-900/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-4xl font-bold mb-4">Why Choose ModernUI?</h2>
+          <p class="text-gray-400 text-lg">Everything you need to build a professional website in record time.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:-translate-y-2 hover:bg-white/10 transition duration-300">
+            <div class="text-4xl mb-6">🚀</div>
+            <h3 class="text-xl font-bold mb-3">Lightning Fast</h3>
+            <p class="text-gray-400 leading-relaxed">Optimized for performance with instant load times and smooth 60fps
+              animations via Tailwind.</p>
+          </div>
+          <div
+            class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:-translate-y-2 hover:bg-white/10 transition duration-300">
+            <div class="text-4xl mb-6">📱</div>
+            <h3 class="text-xl font-bold mb-3">Fully Responsive</h3>
+            <p class="text-gray-400 leading-relaxed">Looks perfect on every device, from large desktop monitors to tiny
+              mobile screens seamlessly.</p>
+          </div>
+          <div
+            class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:-translate-y-2 hover:bg-white/10 transition duration-300">
+            <div class="text-4xl mb-6">🎨</div>
+            <h3 class="text-xl font-bold mb-3">Utility-First</h3>
+            <p class="text-gray-400 leading-relaxed">Built entirely with Tailwind CSS utility classes, making it
+              extremely easy to customize.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-4xl font-bold mb-4">Simple, Transparent Pricing</h2>
+          <p class="text-gray-400 text-lg">Start for free, upgrade when you need more power.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+          <div class="bg-white/5 border border-white/10 p-10 rounded-3xl backdrop-blur-sm flex flex-col">
+            <h3 class="text-2xl text-gray-300 font-semibold mb-2">Starter</h3>
+            <div class="mb-6">
+              <span class="text-5xl font-bold">$0</span>
+              <span class="text-gray-400">/mo</span>
+            </div>
+            <ul class="space-y-4 mb-10 flex-1 text-gray-300">
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Basic components
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Community support
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                1 Project
+              </li>
+            </ul>
+            <button
+              class="w-full bg-white/10 hover:bg-white/20 text-white border border-white/10 py-3 rounded-xl font-semibold transition cursor-pointer">
+              Choose Starter
+            </button>
+          </div>
+
+          <div
+            class="bg-primary/5 border border-primary/30 p-10 rounded-3xl relative transform md:-translate-y-4 shadow-2xl shadow-primary/20 flex flex-col">
+            <div
+              class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white px-4 py-1 rounded-full text-sm font-bold tracking-wide">
+              MOST POPULAR
+            </div>
+            <h3 class="text-2xl text-indigo-300 font-semibold mb-2">Pro</h3>
+            <div class="mb-6">
+              <span class="text-5xl font-bold">$29</span>
+              <span class="text-indigo-200/60">/mo</span>
+            </div>
+            <ul class="space-y-4 mb-10 flex-1 text-gray-200">
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                All premium components
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Priority support
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Unlimited Projects
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Custom animations
+              </li>
+            </ul>
+            <button
+              class="w-full bg-primary hover:bg-indigo-600 text-white py-3 rounded-xl font-semibold transition shadow-lg shadow-indigo-500/25 hover:-translate-y-0.5 cursor-pointer">
+              Choose Pro
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <footer class="border-t border-white/10 bg-slate-900/80 pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between gap-10 mb-16">
+          <div class="md:w-1/3">
+            <span
+              class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-indigo-400 mb-4 inline-block">
+              Modern Landing page
+            </span>
+            <p class="text-gray-400">Building the web of tomorrow, today with Tailwind CSS.</p>
+          </div>
+          <div class="flex gap-16">
+            <div>
+              <h4 class="text-white font-semibold mb-4">Product</h4>
+              <ul class="space-y-2">
+                <li><a href="#features" class="text-gray-400 hover:text-white transition">Features</a></li>
+                <li><a href="#pricing" class="text-gray-400 hover:text-white transition">Pricing</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition">Documentation</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-white font-semibold mb-4">Company</h4>
+              <ul class="space-y-2">
+                <li><a href="#" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                <li><a href="#" class="text-gray-400 hover:text-white transition">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="pt-8 border-t border-white/5 text-center text-gray-500 text-sm">
+          <p>&copy; 2026 Modern Landing Page. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+
+  <script>
+    let count = 0;
+    const display = document.getElementById('counter-display');
+    const btnDecrease = document.getElementById('btn-decrease');
+    const btnIncrease = document.getElementById('btn-increase');
+
+    function updateCounter(newCount) {
+      count = newCount;
+      display.textContent = count;
+
+      display.classList.remove('number-pop');
+
+      void display.offsetWidth;
+      display.classList.add('number-pop');
+    }
+
+    btnDecrease.addEventListener('click', () => updateCounter(count - 1));
+    btnIncrease.addEventListener('click', () => updateCounter(count + 1));
+  </script>
+</body>
+
+</html>
